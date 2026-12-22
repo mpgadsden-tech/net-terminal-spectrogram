@@ -1,0 +1,16 @@
+{
+  "id": "net-terminal-spectrogram",
+  "name": "Net Terminal Spectrogram",
+  "description": "Live PipeWire spectrogram embedded in Zen's native sidebar media cards, styled in Net Terminal red/gold and TetoFeed CRT black.",
+  "author": "Local custom mod",
+  "version": "1.0.0",
+  "style": { "chrome": "chrome.css" },
+  "scripts": {
+    "spectrogram.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "tags": ["chrome", "zen", "audio", "visualizer"],
+  "fork": ["zen"],
+  "homepage": "https://docs.zen-browser.app/"
+}
